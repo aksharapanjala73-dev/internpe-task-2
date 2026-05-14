@@ -294,3 +294,6 @@ Current version includes all core e-commerce features with a premium user interf
 ---
 
 🔥 This project looks premium and recruiter-level when hosted on GitHub or Vercel!
+
+## live link : 
+https://internpe-task-2-alpha.vercel.app/
